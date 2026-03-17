@@ -1,0 +1,14 @@
+[project]
+name = "hepsim-gsoc2026"
+version = "0.1.0"
+description = "HEPSIM GSoC 2026 evaluation - quark vs gluon jet classification"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.20",
+    "matplotlib>=3.5",
+    "scikit-learn>=1.0",
+]
+
+[project.optional-dependencies]
+dev = ["jupyter>=1.0"]
+energyflow = ["energyflow>=1.0"]
